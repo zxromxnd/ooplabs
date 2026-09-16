@@ -1,0 +1,12 @@
+﻿#pragma code_page(65001)
+#include <windows.h>
+#include "Lab1.rh"
+IDR_MAIN_MENU MENU
+BEGIN
+    MENUITEM "Робота&1", IDM_WORK1
+    MENUITEM "Робота&2", IDM_WORK2
+    POPUP "&Файл"
+    BEGIN
+        MENUITEM "Вихід", IDM_EXIT
+    END
+END

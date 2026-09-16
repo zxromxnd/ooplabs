@@ -1,0 +1,3 @@
+﻿#pragma once
+#define IDD_DIALOG_MOD2 1002
+#define IDC_INPUT_MOD2 1102
