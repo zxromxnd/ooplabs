@@ -1,0 +1,17 @@
+#pragma code_page(65001)
+#include <windows.h>
+101 DIALOGEX 0,0,230,144
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметри вектора"
+FONT 9,"Segoe UI"
+BEGIN
+    LTEXT "Кількість n (1-500)",-1,10,13,110,13
+    EDITTEXT 201,125,10,90,15,ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT "Мінімальне значення",-1,10,39,110,13
+    EDITTEXT 202,125,36,90,15,ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT "Максимальне значення",-1,10,65,110,13
+    EDITTEXT 203,125,62,90,15,ES_AUTOHSCROLL | WS_TABSTOP
+    LTEXT "Межі: від -1e9 до 1e9. Дробова частина через крапку.",-1,10,86,205,24
+    DEFPUSHBUTTON "Виконати",IDOK,59,118,76,17
+    PUSHBUTTON "Скасувати",IDCANCEL,141,118,76,17
+END
