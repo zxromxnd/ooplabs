@@ -1,0 +1,42 @@
+﻿#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDR_MENU MENU
+BEGIN
+    POPUP "&Файл"
+    BEGIN
+        MENUITEM "Зберегти...", IDM_SAVE
+        MENUITEM "Відкрити...", IDM_LOAD
+        MENUITEM "Таблиця об’єктів", IDM_TABLE
+        MENUITEM "Очистити", IDM_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "Вихід", IDM_EXIT
+    END
+    POPUP "&Об'єкти"
+    BEGIN
+        MENUITEM "Крапка", IDM_POINT
+        MENUITEM "Лінія", IDM_LINE
+        MENUITEM "Прямокутник", IDM_RECT
+        MENUITEM "Еліпс", IDM_ELLIPSE
+        MENUITEM "Лінія з кружечками", IDM_LINE_OO
+        MENUITEM "Каркас куба", IDM_CUBE
+    END
+    POPUP "&Довідка"
+    BEGIN
+        MENUITEM "Про програму", IDM_ABOUT
+    END
+END
+
+IDB_TOOLS BITMAP "tools.bmp"
+
+201 DIALOGEX 0,0,340,230
+STYLE DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "Таблиця об’єктів"
+FONT 9,"Segoe UI"
+BEGIN
+    CONTROL "",501,"SysListView32",WS_CHILD | WS_VISIBLE | WS_TABSTOP | WS_BORDER | 1 | 4 | 8,6,6,328,193
+    PUSHBUTTON "Видалити",502,6,207,70,16
+    PUSHBUTTON "Закрити",IDCANCEL,264,207,70,16
+END

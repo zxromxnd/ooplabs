@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup Label="ProjectConfigurations">
+<ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+</ItemGroup>
+<PropertyGroup Label="Globals"><ProjectGuid>{3B36C650-0852-53A9-8CB7-0346EBCD60DB}</ProjectGuid><Keyword>Win32Proj</Keyword><RootNamespace>Lab5</RootNamespace><WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+<PropertyGroup><OutDir>$(ProjectDir)bin\$(Platform)\$(Configuration)\</OutDir><IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\</IntDir></PropertyGroup>
+<ItemDefinitionGroup><ClCompile><WarningLevel>Level4</WarningLevel><TreatWarningAsError>true</TreatWarningAsError><SDLCheck>true</SDLCheck><PreprocessorDefinitions>UNICODE;_UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp17</LanguageStandard><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><PrecompiledHeader>NotUsing</PrecompiledHeader></ClCompile><Link><SubSystem>Windows</SubSystem><AdditionalDependencies>user32.lib;gdi32.lib;comctl32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies></Link></ItemDefinitionGroup>
+<ItemGroup><ClCompile Include="application.cpp" /><ClCompile Include="cube_shape.cpp" /><ClCompile Include="ellipse_shape.cpp" /><ClCompile Include="Lab5.cpp" /><ClCompile Include="line_oo_shape.cpp" /><ClCompile Include="line_shape.cpp" /><ClCompile Include="my_editor.cpp" /><ClCompile Include="my_table.cpp" /><ClCompile Include="object_file.cpp" /><ClCompile Include="point_shape.cpp" /><ClCompile Include="rect_shape.cpp" /><ClCompile Include="shape.cpp" /><ClCompile Include="table_commands.cpp" /><ClCompile Include="toolbar.cpp" /></ItemGroup>
+<ItemGroup><ClInclude Include="application.h" /><ClInclude Include="cube_shape.h" /><ClInclude Include="ellipse_shape.h" /><ClInclude Include="framework.h" /><ClInclude Include="line_oo_shape.h" /><ClInclude Include="line_shape.h" /><ClInclude Include="my_editor.h" /><ClInclude Include="my_table.h" /><ClInclude Include="point_shape.h" /><ClInclude Include="rect_shape.h" /><ClInclude Include="resource.h" /><ClInclude Include="shape.h" /><ClInclude Include="toolbar.h" /></ItemGroup>
+<ItemGroup><ResourceCompile Include="Lab5.rc" /></ItemGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
